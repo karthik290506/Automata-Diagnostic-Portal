@@ -80,7 +80,7 @@ st.markdown("""
 """, unsafe_allow_html=True)
 
 def main():
-    st.markdown('<div class="top-banner"><h1>Automata Diagnostic Portal</h1><p>High-Speed Traversal Engine | Responsive Mode</p></div>', unsafe_allow_html=True)
+    st.markdown('<div class="top-banner"><h1>Smart Error Compiler</h1><p>High-Speed Traversal Engine | Responsive Mode</p></div>', unsafe_allow_html=True)
 
     col1, col2 = st.columns([1, 1.3], gap="large")
 
